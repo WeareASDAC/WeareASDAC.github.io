@@ -1610,12 +1610,39 @@ footer {
     filter: drop-shadow(0 24px 48px rgba(0, 0, 0, 0.35));
 }
 
+/* Multiple app showcases */
+.app-showcase + .app-showcase {
+    margin-top: 3rem;
+}
+
+.app-name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0 0 0.25rem;
+}
+
+.app-showcase--reverse .app-showcase-visual {
+    order: -1;
+}
+
+.app-preview-img--web {
+    max-width: 420px;
+    border-radius: 20px;
+    filter: none;
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.25);
+}
+
 /* Apps section responsive */
 @media (max-width: 992px) {
     .app-showcase {
         grid-template-columns: 1fr;
         padding: 2.5rem 2rem;
         gap: 2.5rem;
+    }
+
+    .app-showcase--reverse .app-showcase-visual {
+        order: 0;
     }
 }
 
